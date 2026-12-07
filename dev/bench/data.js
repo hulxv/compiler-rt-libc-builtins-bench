@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796578137709,
+  "lastUpdate": 1796677861942,
   "repoUrl": "https://github.com/hulxv/compiler-rt-libc-builtins-bench",
   "entries": {
     "compiler-rt libc builtins": [
@@ -23980,6 +23980,208 @@ window.BENCHMARK_DATA = {
             "name": "__adddf3 ns/op cancellation [libc]",
             "value": 13.739,
             "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "hulxv",
+            "username": "hulxv",
+            "email": "hulxxv@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "d2adc15af48b47ab043e90987152249ff04c1daf",
+          "message": "Update CNAME",
+          "timestamp": "2026-05-29T20:27:04Z",
+          "url": "https://github.com/hulxv/compiler-rt-libc-builtins-bench/commit/d2adc15af48b47ab043e90987152249ff04c1daf"
+        },
+        "date": 1796677861459,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "__addtf3 size [legacy]",
+            "value": 1415,
+            "unit": "bytes"
+          },
+          {
+            "name": "__addtf3 size [libc]",
+            "value": 2406,
+            "unit": "bytes"
+          },
+          {
+            "name": "__adddf3 size [legacy]",
+            "value": 934,
+            "unit": "bytes"
+          },
+          {
+            "name": "__adddf3 size [libc]",
+            "value": 1506,
+            "unit": "bytes"
+          },
+          {
+            "name": "__addtf3 ns/op normal [legacy]",
+            "value": 16.599,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op normal [legacy]",
+            "value": 13.284,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op subnormal [legacy]",
+            "value": 22.131,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op subnormal [legacy]",
+            "value": 15.585,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op special [legacy]",
+            "value": 7.562,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op special [legacy]",
+            "value": 2.451,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op cancellation [legacy]",
+            "value": 10.471,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op cancellation [legacy]",
+            "value": 5.316,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op normal [libc]",
+            "value": 41.481,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op normal [libc]",
+            "value": 10.892,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op subnormal [libc]",
+            "value": 38.22,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op subnormal [libc]",
+            "value": 10.792,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op special [libc]",
+            "value": 13.642,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op special [libc]",
+            "value": 5.198,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 ns/op cancellation [libc]",
+            "value": 31.535,
+            "unit": "ns"
+          },
+          {
+            "name": "__adddf3 ns/op cancellation [libc]",
+            "value": 10.076,
+            "unit": "ns"
+          },
+          {
+            "name": "__addtf3 instr/op normal [legacy]",
+            "value": 165.61,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op subnormal [legacy]",
+            "value": 220.69,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op special [legacy]",
+            "value": 58,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op cancellation [legacy]",
+            "value": 160.76,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op normal [legacy]",
+            "value": 121.27,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op subnormal [legacy]",
+            "value": 146.87,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op special [legacy]",
+            "value": 31,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op cancellation [legacy]",
+            "value": 113.85,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op normal [libc]",
+            "value": 571.36,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op subnormal [libc]",
+            "value": 518.95,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op special [libc]",
+            "value": 157.97,
+            "unit": "instructions"
+          },
+          {
+            "name": "__addtf3 instr/op cancellation [libc]",
+            "value": 555.26,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op normal [libc]",
+            "value": 188.65,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op subnormal [libc]",
+            "value": 154.12,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op special [libc]",
+            "value": 63.5,
+            "unit": "instructions"
+          },
+          {
+            "name": "__adddf3 instr/op cancellation [libc]",
+            "value": 187.57,
+            "unit": "instructions"
           }
         ]
       }
